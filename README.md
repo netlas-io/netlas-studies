@@ -25,7 +25,7 @@ pip install -r requirements.txt
 python3 stream_runner.py \    
   --query protocol:"postgres" \
   --size 500 \
-  --token gBfDBjHZs2TGGBtLmIoW0HPeqYIsBehq \
+  --token YOUR_TOKEN \
   --out ./results
 ```
 
