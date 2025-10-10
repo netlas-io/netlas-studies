@@ -107,9 +107,3 @@ This tool is designed for **defensive security research only**:
 
 The tool only processes metadata already collected by Netlas scans and does not perform any active probing.
 
-## References
-
-- [CIS MongoDB Benchmark](https://www.cisecurity.org/benchmark/mongodb)
-- [CIS MySQL Benchmark](https://www.cisecurity.org/benchmark/mysql)  
-- [NIST Cybersecurity Framework](https://www.nist.gov/cyberframework)
-- [Elasticsearch Security](https://www.elastic.co/guide/en/elasticsearch/reference/current/security-settings.html)
